@@ -1,0 +1,3 @@
+Welcome to the AWS automation lab.
+
+This file was uploaded by create_s3_bucket.sh.
